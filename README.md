@@ -28,7 +28,7 @@ HookEcho was built with Claude, an AI assistant made by Anthropic. Claude wrote 
 |---|---|---|
 | ![3D surfaces view](docs/3d-surfaces.png) | ![3D cloud view](docs/3d-cloud.png) | ![View from under the storm](docs/under-the-storm.png) |
 
-*Draw a box around a storm and press 3D view. The funnel marks where the radar found rotation; it is not a picture of a tornado.*
+*Draw a box around a storm and press 3D view. The funnel marks where the radar found rotation; it is not a picture of a tornado. Currently its doing the 3d graphics on the CPU, i am working to add GPU rendering instead*
 
 ### Hurricanes too
 
