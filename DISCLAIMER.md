@@ -1,6 +1,6 @@
 # Disclaimer and Terms of Use
 
-**Last updated:** [date of release]
+**Last updated:** whenever
 
 By downloading, installing or using HookEcho, you agree to these terms. If you do not agree, do not use HookEcho.
 
