@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** [date of release]
+**Last updated:** 12/26/26
 
 HookEcho is a free, open-source program that runs on your own computer. This policy explains what information it handles. In short: **HookEcho has no accounts, no analytics, no ads and no servers of its own. The developer never receives your data.**
 
