@@ -8,7 +8,7 @@
 
 ## Made with AI
 
-HookEcho was built by [your name] working with Claude, an AI assistant made by Anthropic. Claude wrote most of the code under my direction; I chose the features, tested it and decided what went in. The radar math follows published meteorology methods, but please open an issue if anything looks wrong.
+HookEcho was built with Claude, an AI assistant made by Anthropic. Claude wrote most of the code under my direction; I chose the features, tested it and decided what went in. The radar math follows published meteorology methods, but please open an issue if anything looks wrong.
 
 ## See it in action
 
