@@ -91,7 +91,7 @@ HookEcho runs on Linux today. These are planned next:
 - 📱 **Android app:** HookEcho on your phone, with the same radar products and warning alarms. The aim is a free alternative to paid mobile radar apps.
 - 🪟 **Windows:** a Windows version has been built and tested in an emulator; an official release will follow.
 
-Dates aren't set yet. Watch or star this repository to hear when they're ready, and open an issue if you'd like to help test.
+Dates aren't set yet. Watch or star this repository to hear when they're ready, and open an issue if you'd like to help test. Along with that 1.19 is coming soon!
 
 ## Install (Linux)
 
